@@ -1,8 +1,8 @@
 class Split < Formula
   desc "Manage shared expenses and connect MCP clients to Split by Yoink Labs"
   homepage "https://github.com/yoink-labs/homebrew-tap"
-  url "https://github.com/yoink-labs/homebrew-tap/releases/download/split-v0.3.21/split-0.3.21.tar.gz"
-  sha256 "2fc6008dfe1d97f495997b994021da323f7464ac63333b5f3233630477b9a344"
+  url "https://github.com/yoink-labs/homebrew-tap/releases/download/split-v0.3.22/split-0.3.22.tar.gz"
+  sha256 "c281ffb243480defb78d33c0514999d6811f4d935aa53a7eff3d8d5a032b8bf6"
 
   depends_on "imagemagick"
   depends_on "node"
@@ -21,7 +21,7 @@ class Split < Formula
   end
 
   test do
-    assert_equal "split 0.3.21", shell_output("#{bin}/split --version").strip
+    assert_equal "split 0.3.22", shell_output("#{bin}/split --version").strip
     assert_match "Usage: split", shell_output("#{bin}/split --help")
   end
 end
