@@ -1,8 +1,8 @@
 class Split < Formula
   desc "Manage shared expenses and connect MCP clients to Split by Yoink Labs"
   homepage "https://github.com/yoink-labs/homebrew-tap"
-  url "https://github.com/yoink-labs/homebrew-tap/releases/download/split-v0.5.1/split-0.5.1.tar.gz"
-  sha256 "8592738411223e7ba75c138da592ba92e31b13c2e9ae9c659d70b85efbfe4668"
+  url "https://github.com/yoink-labs/homebrew-tap/releases/download/split-v0.5.2/split-0.5.2.tar.gz"
+  sha256 "865cbdd4cd22771bedfc430c7155d5c023835dc7ba7652d14d31b0a1e0d90db0"
 
   depends_on "imagemagick"
   depends_on "node"
@@ -21,7 +21,7 @@ class Split < Formula
   end
 
   test do
-    assert_equal "split-finance 0.5.1", shell_output("#{bin}/split-finance --version").strip
+    assert_equal "split-finance 0.5.2", shell_output("#{bin}/split-finance --version").strip
     assert_match "Usage: split-finance", shell_output("#{bin}/split-finance --help")
     refute_predicate bin/"split", :exist?
     refute_predicate bin/"split", :symlink?
