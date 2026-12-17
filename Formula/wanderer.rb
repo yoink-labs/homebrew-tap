@@ -1,8 +1,8 @@
 class Wanderer < Formula
   desc "Plan trips, bookings, receipts and flights; connect AI assistants over MCP"
   homepage "https://github.com/yoink-labs/Wanderer/tree/main/cli"
-  url "https://github.com/yoink-labs/Wanderer/releases/download/wanderer-cli-v0.2.0/wanderer-cli-0.2.0.tgz"
-  sha256 "42eae177a79d6851d491f5fb0365402b181f05ccc8764df70152f63b8e2cce71"
+  url "https://github.com/yoink-labs/Wanderer/releases/download/wanderer-cli-v0.3.0/wanderer-cli-0.3.0.tgz"
+  sha256 "01841a440df43d7fccead4f82386bbdeaf0cf7fe4da1378d23a75a35f43146cf"
   license "MIT"
 
   depends_on "node"
@@ -22,7 +22,7 @@ class Wanderer < Formula
   end
 
   test do
-    assert_equal "wanderer 0.2.0", shell_output("#{bin}/wanderer --version").strip
+    assert_equal "wanderer 0.3.0", shell_output("#{bin}/wanderer --version").strip
     assert_match "Usage: wanderer", shell_output("#{bin}/wanderer --help")
   end
 end
